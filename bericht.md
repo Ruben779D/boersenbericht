@@ -1,5 +1,5 @@
 # Börsenbericht
-Stand: 22. Dezember, 14:00 Uhr
+Stand: 22. Dezember, 13:50 Uhr
 Stimmung: Vor Weihnachten sind die Anleger gut gelaunt, der DAX steigt den vierten Tag in Folge. Nur Chip-Aktien haben es heute schwer.
 
 ## Schlussstände von Montag
