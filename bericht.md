@@ -1,53 +1,55 @@
 # Börsenbericht
-Stand: 24. Dezember, 14:16 Uhr
-Stimmung: Der DAX geht mit fünf Gewinntagen am Stück in die Weihnachtspause. Auch in den USA und Asien ist die Laune gut.
+Stand: 25. Dezember, 9:08 Uhr
+Stimmung: Die US-Börsen gehen mit Gewinnen in die Weihnachtspause. In Tokio drückt der Streit um KI-Chips heute etwas auf die Laune.
 
-## Schlussstände von Mittwoch
-- **DAX:** 26.306 Punkte, +1,4 %, knapp 700 Punkte unter dem Rekordhoch von Mitte November
-- **Dow Jones:** 50.106 Punkte, +0,7 %
-- **S&P 500:** 7.378 Punkte, +0,8 %
-- **Nasdaq:** 25.029 Punkte, +1,1 %
+## Schlussstände
+- **DAX (Mittwoch):** 26.306 Punkte, +1,4 %, der fünfte Gewinntag in Folge
+- **Dow Jones (Donnerstag):** 50.539 Punkte, +0,9 %
+- **S&P 500 (Donnerstag):** 7.431 Punkte, +0,7 %, höchster Schluss seit Mitte November
+- **Nasdaq (Donnerstag):** 25.187 Punkte, +0,6 %
 
-## Heute
-- **Frankfurt:** Die Börse hat an Heiligabend zu, es gibt also auch keinen DAX.
-- **USA:** Gehandelt wird nur bis 19 Uhr unserer Zeit. Die Futures (Wetten auf den Börsenstart) lagen am Mittag 0,2 bis 0,3 % im Plus.
-- **Tokio:** Der Nikkei schließt 0,7 % höher bei 60.615 Punkten.
-- **Übriges Asien:** Seoul und Hongkong legen leicht zu, Shanghai tritt auf der Stelle.
+## Heute früh
+- **Frankfurt und USA:** Beide Börsen haben heute zu. Weiter geht es am Montag.
+- **Tokio:** Der Nikkei schließt 0,6 % tiefer bei 60.245 Punkten.
+- **Shanghai:** Im frühen Handel ging es um 0,4 % runter.
+- **Hongkong und Seoul:** wegen Weihnachten geschlossen
 
 ## Was die Märkte bewegt
-- **Zollpause:** Die USA und China verlängern ihre Handelsruhe um sechs Monate bis zum 10. Juli 2027. China hat das heute bestätigt.
-- **Chips:** Chip-Aktien haben sich vom Rutsch am Dienstag erholt. Der US-Kongress will den Export von KI-Chips nach China strenger regeln, aber Trump hat das Gesetz noch nicht unterschrieben und äußert Zweifel.
-- **Öl:** Laut Trump gibt es gerade keine neuen Angriffspläne gegen den Iran. Der Ölpreis fiel am Mittwoch um mehr als 3 %, das hilft vielen Firmen.
-- **Inflation und Zinsen:** Die US-Kernrate (Preise ohne Energie und Lebensmittel) stieg im November auf 3,4 %, so hoch wie seit rund drei Jahren nicht. Viele rechnen deshalb im Januar mit höheren US-Zinsen. Das ist der größte Dämpfer für die gute Laune.
+- **Zollpause:** Die USA und China verlängern ihre Handelsruhe bis zum 10. Juli 2027. Das hat die US-Börsen am Donnerstag gestützt.
+- **KI-Chips:** Trump will das Gesetz unterschreiben, das den Verkauf der stärksten KI-Chips nach China verbietet. Nach letztem Stand war es noch nicht unterschrieben. China droht mit Gegenmaßnahmen, Chip-Aktien gaben nach.
+- **Zinsen:** Die US-Kernrate (Inflation ohne Energie und Lebensmittel) liegt bei 3,4 %. Viele rechnen deshalb Ende Januar mit höheren US-Zinsen. Zehnjährige US-Staatsanleihen bringen schon rund 5 % Zinsen im Jahr.
+- **Wenig Handel:** Über die Feiertage sind kaum Anleger aktiv. Dann können Kurse schon bei kleinen Aufträgen stärker schwanken.
 
 ## Auffällige Aktien
-- **Nvidia:** +4,4 % am Mittwoch, nach dem Minus vom Dienstag
-- **Anthropic:** +10,9 % am Mittwoch, nach rund 11 % Minus an den zwei Tagen davor
-- **Rheinmetall:** +3,6 %, stärkster Wert im DAX
-- **Siemens Energy:** +3,1 %, Anleger setzen wieder auf Strom für Rechenzentren
-- **Zalando:** -0,3 %, einziger Verlierer im DAX
-- **Nissan:** rund +13 % heute in Tokio, nach Berichten über Fusionsgespräche mit Honda und eine Zusammenarbeit mit Toyota
+- **Salesforce:** +1,9 %, stärkster Wert im Dow Jones, in dem alle 30 Aktien zulegten
+- **Microsoft:** +1,4 %
+- **Nvidia:** +0,7 %, trotz der Nachricht zum Chip-Gesetz
+- **Intel:** -2,1 %, viele andere Chip-Aktien gaben ebenfalls nach
+- **XPLR Infrastructure:** rund +96 %, ein Fonds des Investors Ares will die Energiefirma kaufen
+- **Softbank:** -1,7 % heute in Tokio, laut Bloomberg ist der Börsengang einer US-Tochter vorerst vom Tisch
 
 ## Gold, Öl, Bitcoin, Euro
-- **Gold:** rund 3.660 Dollar je Unze, +0,7 %
-- **Öl:** Brent (Nordsee) rund 88 Dollar je Fass, WTI (USA) rund 81 Dollar, beide leicht im Minus
-- **Bitcoin:** rund 48.300 Dollar, +2,3 % in 24 Stunden
+- **Gold:** rund 3.640 Dollar je Unze, leicht im Plus
+- **Öl:** WTI (USA) rund 81 Dollar je Fass. Brent (Nordsee) je nach Quelle rund 88 bis 91 Dollar.
+- **Bitcoin:** rund 49.000 Dollar, etwa +5 % in 24 Stunden
 - **Euro:** rund 1,07 Dollar
 
 ## Was ansteht
-- **Freitag, 25. Dezember:** kein Handel in Frankfurt und den USA
-- **Montag, 28. Dezember:** Der DAX startet wieder.
+- **Montag, 28. Dezember:** Frankfurt und die USA handeln wieder, London hat noch zu.
 - **Mittwoch, 30. Dezember:** letzter Handelstag des Jahres in Frankfurt, nur bis 14 Uhr. Um 20 Uhr kommt das Protokoll der letzten US-Zinssitzung.
-- **Donnerstag, 31. Dezember:** Frankfurt hat zu, die US-Börsen handeln normal.
+- **Donnerstag, 31. Dezember:** Frankfurt hat zu, die US-Börsen handeln. Aus China kommen Zahlen zur Stimmung in der Wirtschaft, aus den USA die wöchentlichen Anträge auf Arbeitslosenhilfe.
+- **Freitag, 1. Januar:** Fast überall ist Feiertag. Laut Terminkalender starten US-Zölle von 50 % auf Autos und Stahl aus Kanada.
 
 ## Quellen
 - dpa-AFX (ariva.de)
-- Dow Jones Newswires (finanzen.net, finanzen.at)
-- aktiencheck.de
+- Dow Jones Newswires (finanzen.at)
 - Associated Press
+- AFP (Malay Mail)
+- ABC News
 - Yahoo Finance
-- Invezz
-- The Company Chronicle
-- Newsquawk (StockNow)
-- Investing.com
-- Deutsche Börse
+- Stocktitan
+- aktiencheck.de
+- Börsen-Zeitung
+- Kabutan
+- The Rio Times
+- KuCoin
